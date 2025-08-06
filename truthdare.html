@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Flip & Reveal: Truth or Dare</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Flip & Reveal: Truth or Dare</h1>
+
+  <div class="arrow-container" onclick="spinArrow()">
+    <div class="arrow-wheel">
+      <div class="arrow" id="arrow"></div>
+      <div class="truth-label">TRUTH</div>
+      <div class="dare-label">DARE</div>
+    </div>
+    <div class="result-display" id="result-display">
+      <!-- Selected truth/dare will appear here -->
+    </div>
+  </div>
+
+  <audio id="flipSound" src="https://www.fesliyanstudios.com/play-mp3/387"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
